@@ -1,5 +1,7 @@
 Welcome to the binge wiki!
 
+Roles
+***
 * **Projektledare** Lina 
 * **Vice projektledare** Niklas
 * **Github-ansvarig** Niklas
