@@ -1,4 +1,4 @@
-Welcome to the binge wiki!
+Welcome to the bingy wiki!
 
 Roles
 ***
