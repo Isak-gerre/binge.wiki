@@ -1,6 +1,6 @@
 Welcome to the binge wiki!
 
-**Projektledare** Lina **Vice projektledare** Niklas
+**Projektledare** Lina **Vice projektledare** Niklas \br
 **Github-ansvarig** Niklas
 **CSS-struktur** Matilda
 **Funktioner JS** Ivan
