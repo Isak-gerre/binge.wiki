@@ -15,3 +15,5 @@ Welcome to the binge wiki!
 * **Kod-debugger** Isak
 * **Prototyp-ansvarig** Elsa
 * **Transition-ansvarig** Isak
+***
+
