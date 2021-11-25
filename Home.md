@@ -18,4 +18,3 @@ Roles
 * **Prototyp-ansvarig** Elsa
 * **Transition-ansvarig** Isak
 ***
-
