@@ -1,3 +1,5 @@
+# Pages
+
 Activities:
 * See friend reviews
 * See friend kommentarer
@@ -24,16 +26,15 @@ Movie Profile (Movie Description):
 * Length of movie
 * (Actor)
 * (Producer)
-
-Buttons: 
-* Seen yes/no
-* Watch later
-* Stream Providers
-* Relevant for friends
-* Review from friends
-* Comments
-* Rating
-* Recommended
+* Buttons: 
+  * Seen yes/no
+  * Watch later
+  * Stream Providers
+  * Relevant for friends
+  * Review from friends
+  * Comments
+  * Rating
+  * Recommended
 
 
 Search:
