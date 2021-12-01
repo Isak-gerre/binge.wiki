@@ -18,3 +18,4 @@
 | **Prototype Manager**| Elsa |
 | **Transitions Supervisor**| Isak |
 | **Site Relations Expert**| Lina |
+| **State Managers**| Lina, Isak |
