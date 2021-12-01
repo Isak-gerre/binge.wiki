@@ -1,7 +1,7 @@
 ```js
     "users":{
         "id":{
-            "id": string,
+            "id": int,
             "firstname": string,
             "lastname": string,
             "username": string,
@@ -18,43 +18,18 @@
             "following": [ints],
             "watch_later": [ints], 
             "watched": [ints], 
-            "hour_watched": {
-                "action":{
-                    "duration": int
-                },
-                "romance":{
-                    "duration": int
-                },
-                "horror":{
-                    "duration": int
-                },
-                "total": int
-            },
-            "reviewed": [ints],
-            "stars_given": int, 
-            "activities": [ints],
-            "friends_activities": [ints], 
+            "activities": [ints] 
         }
     },
     "activities":{
         "act_id":{
-            "id": string,
-            "userID": string,
-            "movieID": string,
+            "id": int,
+            "userID": int,
+            "movieID": int,
             "type": string,
-            "genre": string,
             "date": string,
             "comment": string, 
             "rate": string,
-        }
-    },
-    "movie_reviews":{
-        "movieID":{
-            "userID":{
-                "date": string,
-                "comment": string, 
-                "rate": string
-            }
         }
     }
 }
