@@ -15,10 +15,7 @@
             "region": string,
             "active_streaming_services":[strings],
             "followers": [ints],
-            "following": [ints],
-            "watch_later": [ints], 
-            "watched": [ints], 
-            "activities": [ints] 
+            "following": [ints]
         }
     },
     "activities":{
